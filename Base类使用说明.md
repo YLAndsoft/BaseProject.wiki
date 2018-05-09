@@ -176,8 +176,11 @@
     }
 ```
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/SYFragment.java)
-
-### MenuFragmentActivity: <br>
+ <br>
+### MenuFragmentActivity: 
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/DemoActivity.java)
+ <br>
+### BaseLazyLoadFragment: 
+[具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/SYTabItemFragment.java)
 
 
