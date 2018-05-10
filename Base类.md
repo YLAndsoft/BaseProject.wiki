@@ -14,6 +14,12 @@
    * [2.4.逻辑操作](#2.5) 
    * [2.5.事件操作](#1.6) 
    * [2.6.其他方法](#2.7) 
+* 3.BaseFragmentActivity：
+   * [方法同BaseActivity](#00) 
+* 4.MenuFragmentActivity: 
+[具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/DemoActivity.java)
+* 4.BaseLazyLoadFragment:
+[具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/SYTabItemFragment.java)
 
 ### BaseActivity:
 <h4 id="1.1">1.1.相关参数设置</h4> 
@@ -162,7 +168,10 @@
 ```
 
 [详细demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/activity/TestBaseActivity.java)
+
+
 ### BaseFragment: <br>
+
 <h4 id="2.5">2.5.逻辑操作</h4> 
 
 ``` java 
