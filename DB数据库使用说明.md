@@ -1,4 +1,4 @@
-## DB类使用说明
+## DB类使用说明：此类是对于xutils3的封装
  ### DBManageHelper.java:
 
 * [1.创建数据库](#1)
