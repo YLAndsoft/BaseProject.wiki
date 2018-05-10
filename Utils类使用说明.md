@@ -1,3 +1,7 @@
+##工具类使用：<br>
+1.使用前请先在Application中初始化：<br>
+    Utils.init(this); <br>
+    ClipUtils.init(this); <br>
 * [SP存储工具类](#1.1)
 
 * [动画工具类](#1.2)
