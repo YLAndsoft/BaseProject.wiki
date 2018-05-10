@@ -1,14 +1,23 @@
 ## Base类使用说明：对Activity,Fragment,FragmentActivity,RecyclerAdapter的封装使用
 -----
-* [1.BaseActivity](#1) 
+* 1.BaseActivity：
+   * [1.1.相关参数设置](#1.1) 
+   * [1.2.绑定布局](#1.2) 
+   * [1.3.绑定控件](#1.3) 
+   * [1.4.绑定监听](#1.4) 
+   * [1.5.逻辑操作](#1.5) 
+   * [1.6.事件操作](#1.6) 
+   * [1.7.其他方法](#1.7) 
+* 2.BaseFragment：
+   * [2.1.绑定布局](#1.2) 
+   * [2.2.绑定控件](#1.3) 
+   * [2.4.逻辑操作](#2.5) 
+   * [2.5.事件操作](#1.6) 
+   * [2.6.其他方法](#2.7) 
 
-<h4 id="1">1.BaseActivity</h4> 
+### BaseActivity:
+<h4 id="1.1">1.1.相关参数设置</h4> 
 
-``` java 
-
-```
-### BaseActivity: <br>
-1.相关参数设置
 ``` java
  @Override
     public void initParms(Bundle parms) {
@@ -19,7 +28,8 @@
         setSetActionBarColor(true, R.color.system_bar_color);//设置状态栏主题颜色true
     }
 ``` 
-2.绑定布局 <br>
+<h4 id="1.2">1.2.绑定布局</h4> 
+
 ``` java
     @Override
     public View bindView() {
@@ -33,7 +43,8 @@
         return R.layout.test_activity;
     }
 ``` 
-3.绑定控件
+<h4 id="1.3">1.3.绑定控件</h4> 
+
 ``` java
     @Override
     public void initView(View view) { 
@@ -42,7 +53,8 @@
         TextView test3 = findViewById(R.id.test3);
     }
 ``` 
-4.绑定监听
+<h4 id="1.4">1.4.绑定监听</h4> 
+
 ``` java 
     @Override
     public void setListener() {
@@ -52,7 +64,8 @@
         test3.setOnClickListener(this);
     }
 ``` 
-5.逻辑操作
+<h4 id="1.5">1.5.逻辑操作</h4> 
+
 ``` java 
     @Override
     public void doBusiness(Context mContext) {
@@ -60,7 +73,8 @@
         test1.setText("测试");
     }
 ```
-6.点击事件操作
+<h4 id="1.6">1.6.事件操作</h4> 
+
 ``` java 
     @Override
     public void widgetClick(View v) {
@@ -77,7 +91,8 @@
         }
     }
 ``` 
-7.其余方法：
+<h4 id="1.7">1.7.其他方法</h4> 
+
 ``` java 
     /**
      * [页面跳转]
@@ -148,38 +163,39 @@
 
 [详细demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/activity/TestBaseActivity.java)
 ### BaseFragment: <br>
-1.绑定布局：
-``` java
-    @Override
-    public View bindView() {
-        //View inflate = LayoutInflater.from(mContext).inflate(R.layout.test, null);
-        return null;
-    }
+<h4 id="2.5">2.5.逻辑操作</h4> 
 
-    @Override
-    public int bindLayout() {
-        return R.layout.sy_activity;
-    }
-```
-2.绑定控件：
-``` java 
-    @Override
-    protected void initView() {
-        //x.view().inject(this,mContextView);
-    }
-```
-3.逻辑操作：
 ``` java 
     @Override
     protected void initData() {
      //逻辑操作
     }
 ``` 
-4.点击事件操作：
+<h4 id="2.7">2.7.其他方法</h4> 
+
 ``` java 
-    @Override
-    public void widgetClick(View v) {
-       //点击事件操作，同BaseActivity
+    /**
+     * [吐出Toast]
+     * @param msg
+     */
+    protected void showToast(String msg){
+        if(Fyl.isShowToast){
+            if(null!=getApplicationContext()){
+                Toast.makeText(mContext,msg, Toast.LENGTH_SHORT).show();
+            }
+        }
+    }
+```
+``` java
+    /**
+     * [打印日志]
+     * @param msg
+     */
+    public static final String TAG1 = "BaseActivity";
+    protected void showLog(String msg){
+        if(Fyl.isShowLog){
+            Log.i(TAG1,msg);
+        }
     }
 ```
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/SYFragment.java)
