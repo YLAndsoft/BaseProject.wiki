@@ -18,8 +18,9 @@
    * [方法同BaseActivity](#00) 
 * 4.MenuFragmentActivity: 
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/DemoActivity.java)
-* 4.BaseLazyLoadFragment:
+* 5.BaseLazyLoadFragment:
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/SYTabItemFragment.java)
+
 
 ### BaseActivity:
 <h4 id="1.1">1.1.相关参数设置</h4> 
