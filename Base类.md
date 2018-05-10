@@ -1,4 +1,4 @@
-## Base类使用说明 <br>
+## Base类使用说明：对Activity,Fragment,FragmentActivity的封装使用
 -----
 ### BaseActivity: <br>
 1.相关参数设置
