@@ -67,7 +67,11 @@ public class DownloadInfo implements Serializable {
      * @param  clazz 增加的类型 User.class/String.class
      * @return 返回所有对象
      */
-   DBManageHelper.insert(@NonNull T data,@NonNull Class<T> clazz)
+   DBManageHelper.insert(@NonNull T data,@NonNull Class<T> clazz) 
+   使用：
+   DownloadInfo info = new DownloadInfo();
+   info.setAppName("111");
+   DBManageHelper.insert(info, DownloadInfo.class);
 ``` 
 <h4 id="3.2">3.2.增加集合数据</h4>
 
@@ -78,7 +82,7 @@ public class DownloadInfo implements Serializable {
      * @param  clazz 增加的数据类型 User.class/String.class
      * @return 返回所有对象
      */
-   DBManageHelper.insert(@NonNull List<T> list,@NonNull Class<T> clazz)
+   DBManageHelper.insert(@NonNull List<T> list,@NonNull Class<T> clazz) 
 ``` 
 <h4 id="4.1">4.1.查询所有数据</h4>
 
