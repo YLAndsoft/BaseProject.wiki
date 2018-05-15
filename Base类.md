@@ -20,6 +20,8 @@
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/DemoActivity.java)
 * 5.BaseLazyLoadFragment:
 [具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo1/fragment/SYTabItemFragment.java)
+* 6.BaseRecyclerAdapter:
+[具体使用详见demo](https://github.com/YLAndsoft/BaseProject/blob/master/app/src/main/java/pro/base/com/baseproject/demo7/BaseRecyclerActivity.java)
 
 
 ### BaseActivity:
